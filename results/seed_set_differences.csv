@@ -1,0 +1,3 @@
+split,comparison,diff,ci_low,ci_high
+scaffold,+hpo_cholestasis minus +hpo_hepatocellular,-0.008426546355794873,-0.019547374636170615,-0.00023099422332053423
+target_K=None,+hpo_cholestasis minus +hpo_hepatocellular,-0.018265510948118124,-0.032849885387234004,-0.0006160907843093436

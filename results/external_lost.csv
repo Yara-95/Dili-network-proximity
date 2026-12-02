@@ -1,0 +1,126 @@
+drug_name,Ingredient,score,label,year,old_enough
+aducanumab,Aducanumab,E,0,2021.0,False
+aflibercept,Aflibercept,E,0,2011.0,True
+alirocumab,Alirocumab,E,0,2015.0,True
+aliskiren,Aliskiren,C,1,2007.0,True
+amivantamab,Amivantamab,E,0,2021.0,False
+amphotericin-b,Amphotericin-B,C,1,1971.0,True
+androgenic steroids,Androgenic steroids,A,1,,True
+anifrolumab,Anifrolumab,E,0,2021.0,False
+artecaine,Artecaine,E,0,2000.0,True
+atezolizumab,Atezolizumab,B,1,2016.0,True
+atoltivimab,Atoltivimab,E,0,2020.0,False
+attapulgite,Attapulgite,E,0,,False
+avacincaptad pegol,Avacincaptad pegol,E,0,2023.0,False
+avelumab,Avelumab,B,1,2017.0,True
+axatilimab,Axatilimab,E,0,2024.0,False
+bamlanivimab,Bamlanivimab,E,0,2021.0,False
+belimumab,Belimumab,E,0,2011.0,True
+benralizumab,Benralizumab,E,0,2017.0,False
+bezlotoxumab,Bezlotoxumab,E,0,2016.0,False
+brentuximab vedotin,Brentuximab Vedotin,B,1,2011.0,True
+brodalumab,Brodalumab,E,0,2017.0,False
+brolucizumab,Brolucizumab,E,0,2019.0,False
+calaspargase pegol,Calaspargase Pegol,A,1,2018.0,True
+caplacizumab,Caplacizumab,E,0,2019.0,False
+casirivimab,Casirivimab,E,0,2021.0,False
+cemiplimab,Cemiplimab,C,1,2018.0,True
+clopidogrel,Clopidogrel,B,1,1997.0,True
+covid-19 drugs,COVID-19 Drugs,E,0,2021.0,False
+covid-19 monoclonals,COVID-19 Monoclonals,E,0,2021.0,False
+covid-19 vaccines,COVID-19 Vaccines,C,1,2021.0,True
+crizanlizumab,Crizanlizumab,E,0,2019.0,False
+cromolyn,Cromolyn,E,0,1984.0,True
+daclizumab,Daclizumab,C,1,1997.0,True
+daratumumab,Daratumumab,E,0,2015.0,True
+darbepoetin,Darbepoetin,E,0,2022.0,False
+"diazepam, intravenous","Diazepam, Intravenous",E,0,1963.0,True
+dienogestrol,Dienogestrol,A,1,2010.0,True
+donanemab,Donanemab,E,0,2024.0,False
+dostarlimab,Dostarlimab,C,1,2021.0,True
+drotrecogin,Drotrecogin,E,0,2001.0,True
+dulaglutide,Dulaglutide,E,0,2014.0,True
+dupilumab,Dupilumab,E,0,2017.0,False
+durvalumab,Durvalumab,B,1,2017.0,True
+efgartigimod alfa/hyalu,Efgartigimod Alfa/Hyalu,E,0,2023.0,False
+efgartigimod-alfa,Efgartigimod-alfa,E,0,2021.0,False
+emapalumab,Emapalumab,E,0,2018.0,False
+emicizumab,Emicizumab,E,0,2017.0,False
+eptinezumab,Eptinezumab,E,0,2020.0,False
+erenumab,Erenumab,E,0,2018.0,False
+ergot alkaloids,Ergot alkaloids,E,0,1980.0,True
+etesevimab,Etesevimab,E,0,2021.0,False
+evinacumab,Evinacumab,E,0,2021.0,False
+evolocumab,Evolocumab,E,0,2015.0,True
+exenatide,Exenatide,E,0,2005.0,True
+faricimab,Faricimab,E,0,2022.0,False
+flucoxacillin,Flucoxacillin,A,1,,True
+follicle stimulating hormone,Follicle Stimulating Hormone,E,0,1997.0,True
+fremanezumab,Fremanezumab,E,0,2018.0,False
+galcanezumab,Galcanezumab,E,0,2018.0,False
+hyoscyamine,Hyoscyamine,E,0,,False
+ibalizumab,Ibalizumab,E,0,2018.0,False
+imdevimab,Imdevimab,E,0,2021.0,False
+inebilizumab,Inebilizumab,E,0,2020.0,False
+inotuzumab ozogamicin,Inotuzumab Ozogamicin,A,1,2017.0,True
+interferon alfa,Interferon alfa,A,1,1986.0,True
+interferon beta,Interferon beta,A,1,1993.0,True
+ipilimumab,Ipilimumab,A,1,2011.0,True
+isatuximab,Isatuximab,E,0,2020.0,False
+ixekizumab,Ixekizumab,E,0,2016.0,False
+lanadelumab,Lanadelumab,E,0,2018.0,False
+lapatinib,Lapatinib,B,1,2007.0,True
+lecanemab,Lecanemab,E,0,2023.0,False
+luteinizing hormone,Luteinizing Hormone,E,0,2004.0,True
+maftivimab,Maftivimab,E,0,2020.0,False
+margetuximab,Margetuximab,E,0,2020.0,False
+mepolizumab,Mepolizumab,E,0,2015.0,True
+mogamulizumab,Mogamulizumab,C,1,2018.0,True
+muromonab,Muromonab,E,0,1986.0,True
+naxitamab,Naxitamab,E,0,2020.0,False
+necitumumab,Necitumumab,E,0,2015.0,True
+nintedanib,Nintedanib,C,1,2014.0,True
+nivolumab,Nivolumab,A,1,2015.0,True
+norethisterone,Norethisterone,A,1,1973.0,True
+norgestrel,Norgestrel,A,1,1973.0,True
+obiltoxaximab,Obiltoxaximab,E,0,2016.0,False
+ocrelizumab,Ocrelizumab,B,1,2017.0,True
+odesivimal,Odesivimal,E,0,2020.0,False
+olaratumab,Olaratumab,E,0,2016.0,False
+opium,Opium,E,0,,False
+pegaptanib,Pegaptanib,E,0,2004.0,True
+pegloticase,Pegloticase,E,0,2010.0,True
+pembrolizumab,Pembrolizumab,A,1,2014.0,True
+penicillin g & v,Penicillin G & V,C,1,1958.0,True
+pertuzumab,Pertuzumab,E,0,2012.0,True
+physostigmine,Physostigmine,E,0,1946.0,True
+piperacillin/tazobactam,Piperacillin/Tazobactam,B,1,1985.0,True
+plazomcin,Plazomcin,E,0,2018.0,False
+progestins,Progestins,A,1,,True
+ranibizumab,Ranibizumab,E,0,2009.0,True
+raxibacumab,Raxibacumab,E,0,2012.0,True
+regn-3eb,REGN-3EB,E,0,2020.0,False
+reslizumab,Reslizumab,E,0,2016.0,False
+ribocicib,Ribocicib,C,1,2017.0,True
+risankizumab,Risankizumab,E,0,2019.0,False
+rituximab,Rituximab,A,1,1997.0,True
+romosozumab,Romosozumab,E,0,2019.0,False
+salbutamol,Salbutamol,E,0,1982.0,True
+sarms,SARMS,B,1,,True
+siltuximab,Siltuximab,E,0,2014.0,True
+sotrovimab,Sotrovimab,E,0,2021.0,False
+stenabolic,Stenabolic,C,1,,True
+tafasitamab,Tafasitamab,E,0,2020.0,False
+teplizumab,Teplizumab,E,0,2022.0,False
+tezepelumab,Tezepelumab,E,0,2021.0,False
+theophylline,Theophylline,E,0,1982.0,True
+thyroid hormone,Thyroid Hormone,C,1,,True
+thyroxine,Thyroxine,C,1,,True
+tisotumab vedotin,Tisotumab Vedotin,E,0,2021.0,False
+tocilizumab,Tocilizumab,C,1,2010.0,True
+tofersen,Tofersen,E,0,2023.0,False
+tralokinumab,Tralokinumab,E,0,2021.0,False
+trastuzumab emtansine,Trastuzumab emtansine,B,1,2013.0,True
+tremelimumab,Tremelimumab,C,1,2022.0,True
+trifluridine/tipiracil,Trifluridine/Tipiracil,E,0,2015.0,True
+valproate,Valproate,A,1,1978.0,True
